@@ -2,8 +2,6 @@
 
 ## Instructors
 
-# Welcome to L4206 - Optimizing your mobile apps
-
 Kollin Killian, Mobile Lead - Architecture & Strategy, killian@adobe.com
 
 Bipul Agarwal, Computer Scientist, biagarwa@adobe.com
