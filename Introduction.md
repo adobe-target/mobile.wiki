@@ -1,4 +1,4 @@
-# Welcome to L750 | Adobe Target - Mobile Experiences that Convert
+# L750 | Adobe Target - Mobile Experiences that Convert
 
 ## Instructors
 
