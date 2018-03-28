@@ -2,8 +2,6 @@ It is important to verify that all your experiences look right on all the device
 
 ## Using Mobile Preview
 
-You need to create a Preview deeplink from UI
-
 #### 1. Setup a URL Scheme
 
 The preview link uses a URL scheme to open your app. You must specify a unique URL scheme for the preview.
