@@ -40,4 +40,7 @@ Your app opens and starts the Target Mobile Preview Mode.
 
 You can select only a single experience or you can select an experience from each activity
 
-![Experience Selection(https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-preview-experience-selection-1.png)
+![Experience Selection](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-preview-experience-selection-1.png)
+
+### Limitations
+The view must load again for the new content to display after the Launch Experiences button is clicked. The easiest way is to switch to a different screen and then come back to the screen where you are expecting the change to happen.
