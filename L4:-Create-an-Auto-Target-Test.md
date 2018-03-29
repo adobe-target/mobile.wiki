@@ -78,7 +78,7 @@ Select create HTML Offer from the dialog.
 
 3i. Click 'Next' and review your test setup and select 'Auto Target'
 
-![mobile-l3-review-target-screen](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-review-auto-target-screen.png)
+![mobile-l3-review-target-screen](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-review-auto-target-screen.png)
 
 3j. Click 'Next' to go to the Goal & Settings screen. On this screen, select 'Adobe Target' as your reporting source. 
 
