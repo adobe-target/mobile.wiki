@@ -5,8 +5,9 @@ It is important to verify that all your experiences look right on all the device
 #### 1. Setup a URL Scheme
 
 The preview link uses a URL scheme to open your app. You must specify a unique URL scheme for the preview.
+
 For the lab session, we have already embedded a deeplink URL
-adbt://com.adobe.targetmobile
+**adbt://com.adobe.targetmobile**
 
 ![URL Scheme](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-preview-url-scheme-ios.png)
 
