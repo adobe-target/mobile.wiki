@@ -56,6 +56,7 @@ After you delete line #28 and #47, your method should look like this
 ![mobile-l3-type-location](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-type-location.png)
 
 3f. Click on the small arrow after 'Default Content' and select 'Change Offer'. This will open a dialog. 
+Select create HTML Offer from the dialog.
 
 ![mobile-l3-content](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-content.png)
 
