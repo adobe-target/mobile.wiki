@@ -32,9 +32,9 @@ Congrats! You now just ran the demo iOS app in an iPhone 7 simulator. The app ru
 
 ### STEP 4 : Login to the marketing cloud
 
-Open https://ags421.marketing.adobe.com in a new tab or window. Click on 'Sign in with Adobe ID'
+Open https://adobetargetmobile.marketing.adobe.com/target in a new tab or window. Click on 'Sign in with Adobe ID'
 
-Type your username and password:"#" = assigned number at your station
+Type your username and password:
 
 U: adobetargetmobile@gmail.com
 
