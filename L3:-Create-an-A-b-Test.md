@@ -49,23 +49,23 @@ After you delete line #28 and #47, your method should look like this
 ![](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/icon-warning.png) Since all the participants are sharing the same account, it is very important to add the prefix (Eg: K7-L750) to all your activities
 ****
 
-![mobile-l3-rename-activity](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-rename-activity.png)
+![mobile-l3-rename-activity](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-rename-activity.png)
 
 3e. Select or type your location in the box. If your location isn't showing up in the dropdown, that is alright. 
 
-![mobile-l3-type-location](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-type-location.png)
+![mobile-l3-type-location](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-type-location.png)
 
 3f. Click on the small arrow after 'Default Content' and select 'Change Offer'. This will open a dialog. 
 
-![mobile-l3-content](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-content.png)
+![mobile-l3-content](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-content.png)
 
 3g. Give a meaningful name for this experience (eg: 5OFF) so that it is easy to review. 
 
-![mobile-l3-rename-experience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-rename-experience.png)
+![mobile-l3-rename-experience](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-rename-experience.png)
 
 3h. Click on 'Add Experience' and repeat steps 3f and 3g to add your 10FF and SHIPFREE experiences. After you complete this step, your screen should look like this
 
-![mobile-l3-rename-experience](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-add-all-experiences.png)
+![mobile-l3-rename-experience](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-add-all-experiences.png)
 
 3i. Click 'Next' and review your test setup. 
 
@@ -82,7 +82,7 @@ In this lab exercise, we are using Target as a reporting source. You also have t
 
 3l. Click 'Save' and wait a few seconds for the activity to sync. Once it syncs, click on Activate
 
-![mobile-l3-activate](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-activate.png)
+![mobile-l3-activate](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-activate.png)
 
 ### Step 4 : Verify your AB Test
 
