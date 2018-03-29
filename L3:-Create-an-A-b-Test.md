@@ -59,11 +59,11 @@ After you delete line #28 and #47, your method should look like this
 
 ![mobile-l3-content](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-content.png)
 
-3g. Give a meaningful name for this experience (eg: 5OFF) so that it is easy to review. 
+3g. Give a meaningful name for this experience (eg: Travel To Canyon Offer) so that it is easy to review. 
 
 ![mobile-l3-rename-experience](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-rename-experience.png)
 
-3h. Click on 'Add Experience' and repeat steps 3f and 3g to add your 10FF and SHIPFREE experiences. After you complete this step, your screen should look like this
+3h. Click on 'Add Experience' and repeat steps 3f and 3g to add your 5OFF and New Hero Image experiences. After you complete this step, your screen should look like this
 
 ![mobile-l3-rename-experience](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-add-all-experiences.png)
 
