@@ -1,0 +1,1 @@
+Now we are going to create a test where we will show 3 different images and see which one results in a higher conversion rate.
