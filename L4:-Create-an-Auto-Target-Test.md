@@ -2,7 +2,15 @@
 |---|---|
 |**Time**|**15 mins**|
 
-Now we are going to create a test where we will show 3 different images and see which one results in a higher conversion rate. 
+## What is Auto Target?
+Auto-Target uses advanced machine learning to select from multiple high-performing marketer-defined
+experiences, and serves the most tailored experience to each visitor based on his or her individual customer profile
+and the behavior of previous visitors with similar profiles, in order to personalize content and drive conversions
+
+### How can we enable it?
+On step 2 (Targeting) of the AB testing workflow, you have the option of changing your traffic allocation to Auto-target for personalized experiences. Selecting this option enables the systems to leverage Sensei machine learning to personalize a visitor’s experience based on their current Target visitor profile.
+![mobile-l3-autotarget-select](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l4-auto-target-select.png)
+
 
 ![mobile-l3-abtest-story](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-abtest-story.png)
 
