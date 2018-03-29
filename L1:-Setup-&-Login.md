@@ -35,8 +35,8 @@ Congrats! You now just ran the demo iOS app in an iPhone 7 simulator. The app ru
 Open https://ags421.marketing.adobe.com in a new tab or window. Click on 'Sign in with Adobe ID'
 
 Type your username and password:"#" = assigned number at your station
-U: adobesummit750+"#"@gmail.com
-P: @dobeMobile2018
+U: adobetargetmobile@gmail.com
+P: Summitlab18
 
 Click on the 'Target' card. You will now be taken to the Target user interface. 
 
