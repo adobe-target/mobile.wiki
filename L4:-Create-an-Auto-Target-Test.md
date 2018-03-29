@@ -35,7 +35,7 @@ After you delete line #28 and #47, your method should look like this
 
 2c. Here `a1-L750-at` is the name of the target location. **Replace a1 with your unique user number.** 
 
-![mobile-l3-replace-user-number](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-replace-user-number.png)
+![mobile-l3-replace-user-number](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-replace-user-number.png)
 
 2d. Hit **Cmd + S** to save the file.
 
