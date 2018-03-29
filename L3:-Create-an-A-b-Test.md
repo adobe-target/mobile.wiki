@@ -91,5 +91,5 @@ In this lab exercise, we are using Target as a reporting source. You also have t
 
 4b. Target will now randomly assign you into one of the three test experiences. Tada! You've successfully created your first AB test. I got the 10OFF coupon. What did you get?
 
-![mobile-l3-review-test](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-review-test.png)
+![mobile-l3-review-test](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-review-test.png)
 
