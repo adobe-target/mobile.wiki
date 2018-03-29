@@ -37,6 +37,7 @@ Open https://ags421.marketing.adobe.com in a new tab or window. Click on 'Sign i
 Type your username and password:"#" = assigned number at your station
 
 U: adobetargetmobile@gmail.com
+
 P: Summitlab18
 
 Click on the 'Target' card. You will now be taken to the Target user interface. 
