@@ -25,7 +25,7 @@ After you delete line #28 and #47, your method should look like this
 
 ![mobile-l3-uncommen-method](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-uncomment-method.png)
 
-2c. Here `a1-mobile-ab` is the name of the target location. **Replace a1 with your unique user number.** 
+2c. Here `a1-L750-ab` is the name of the target location. **Replace a1 with your unique user number.** 
 
 ![mobile-l3-replace-user-number](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-replace-user-number.png)
 
