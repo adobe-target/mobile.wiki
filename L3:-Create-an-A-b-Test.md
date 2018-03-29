@@ -4,7 +4,7 @@
 
 Now we are going to create a test where we will show 3 different images and see which one results in a higher conversion rate. 
 
-![mobile-l3-abtest-story](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-abtest-story.png)
+![mobile-l3-abtest-story](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-abtest-story.png)
 
 ### Step 1 : Your unique user number
 
