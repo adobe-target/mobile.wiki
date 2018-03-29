@@ -66,11 +66,11 @@ After you delete line #28 and #47, your method should look like this
 3f. Click on the small arrow after 'Default Content' and select 'Change Offer'. This will open a dialog. 
 Select create HTML Offer from the dialog.
 
-![mobile-l3-content](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-content.png)
+![mobile-l3-content](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l4-auto-target-change-offer.png)
 
 3g. Give a meaningful name for this experience (eg: Travel To Canyon Offer) so that it is easy to review. 
 
-![mobile-l3-rename-experience](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-rename-experience.png)
+![mobile-l3-rename-experience](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l4-auto-target-rename_experience.png)
 
 3h. Click on 'Add Experience' and repeat steps 3f and 3g to add your 5OFF and New Hero Image experiences. After you complete this step, your screen should look like this
 
