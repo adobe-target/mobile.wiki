@@ -57,11 +57,11 @@ After you delete line #28 and #47, your method should look like this
 ![](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/icon-warning.png) Since all the participants are sharing the same account, it is very important to add the prefix (Eg: K7-L750) to all your activities
 ****
 
-![mobile-l3-rename-activity](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-rename-activity.png)
+![mobile-l4-rename-activity](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l4-auto-target-rename-activity.png)
 
 3e. Select or type your location in the box. If your location isn't showing up in the dropdown, that is alright. 
 
-![mobile-l3-type-location](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l3-type-location.png)
+![mobile-l3-type-location](https://raw.githubusercontent.com/adobe-target/mobile/master/wiki-images/mobile-l4-auto-target-create.png)
 
 3f. Click on the small arrow after 'Default Content' and select 'Change Offer'. This will open a dialog. 
 Select create HTML Offer from the dialog.
